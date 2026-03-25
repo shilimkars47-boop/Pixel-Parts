@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Syne:wght@500;600&display=swap');
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #060914;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      padding: 20px 0 16px;
+    }
+
+    .nav-section {
+      padding: 0 14px;
+      margin-bottom: 8px;
+    }
+    .nav-label {
+      font-family: 'Orbitron', monospace;
+      font-size: 8px;
+      color: rgba(0,229,255,0.35);
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      padding: 0 10px 10px;
+      border-bottom: 1px solid rgba(0,229,255,0.08);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    ul { list-style: none; }
+    li a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 12px;
+      font-family: 'Syne', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      color: rgba(216,224,240,0.55);
+      text-decoration: none;
+      border-radius: 8px;
+      letter-spacing: 0.3px;
+      transition: background 0.2s, color 0.2s, border-color 0.2s;
+      border: 1px solid transparent;
+      margin-bottom: 2px;
+    }
+    li a:hover {
+      background: rgba(0,229,255,0.07);
+      color: #00e5ff;
+      border-color: rgba(0,229,255,0.18);
+    }
+    li a .ico { font-size: 14px; flex-shrink: 0; width: 18px; text-align: center; }
+
+    .divider {
+      height: 1px;
+      background: rgba(0,229,255,0.07);
+      margin: 10px 14px;
+    }
+
+    .footer-label {
+      margin-top: auto;
+      padding: 0 24px;
+      font-family: 'Orbitron', monospace;
+      font-size: 8px;
+      color: rgba(107,122,154,0.25);
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+  <div class="nav-section">
+    <span class="nav-label">Navigate</span>
+    <ul>
+      <li><a href="main.html" target="mainFrame"><span class="ico">🏠</span> Home</a></li>
+      <li><a href="about.html" target="mainFrame"><span class="ico">ℹ️</span> About</a></li>
+    </ul>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="nav-section">
+    <span class="nav-label">Builds</span>
+    <ul>
+      <li><a href="budget.html" target="mainFrame"><span class="ico">💻</span> All Builds</a></li>
+      <li><a href="compare.html" target="mainFrame"><span class="ico">⚖️</span> Compare</a></li>
+      <li><a href="60pc.html" target="mainFrame"><span class="ico">💡</span> ₹60K</a></li>
+      <li><a href="80pc.html" target="mainFrame"><span class="ico">⚡</span> ₹80K</a></li>
+      <li><a href="1l.html" target="mainFrame"><span class="ico">🚀</span> ₹1 Lakh</a></li>
+      <li><a href="140k.html" target="mainFrame"><span class="ico">🔥</span> ₹1.40 Lakh</a></li>
+      <li><a href="2l.html" target="mainFrame"><span class="ico">💎</span> ₹2 Lakh</a></li>
+    </ul>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="nav-section">
+    <span class="nav-label">Resources</span>
+    <ul>
+      <li><a href="tips.html" target="mainFrame"><span class="ico">📖</span> Tips & Guide</a></li>
+      <li><a href="glossary.html" target="mainFrame"><span class="ico">📚</span> Glossary</a></li>
+      <li><a href="fb.html" target="mainFrame"><span class="ico">📩</span> Enquire</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-label">PIXEL PARTS © 2025</div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Parts — Build Your Dream PC</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; overflow: hidden; background: #04060f; }
+
+    body {
+      display: grid;
+      grid-template-rows: 68px 1fr;
+      grid-template-columns: 190px 1fr;
+      grid-template-areas:
+        "header header"
+        "sidebar main";
+      height: 100vh;
+    }
+
+    iframe { border: none; width: 100%; height: 100%; display: block; }
+
+    #hf {
+      grid-area: header;
+      border-bottom: 1px solid rgba(0,229,255,0.2);
+      box-shadow: 0 2px 20px rgba(0,229,255,0.08);
+    }
+    #sf {
+      grid-area: sidebar;
+      border-right: 1px solid rgba(0,229,255,0.12);
+    }
+    #mf {
+      grid-area: main;
+      overflow: auto;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(0,229,255,0.2) transparent;
+    }
+  </style>
+</head>
+<body>
+  <iframe id="hf" src="header.html"  title="Header"  scrolling="no"></iframe>
+  <iframe id="sf" src="sidebar.html" title="Sidebar" scrolling="no" name="sideFrame"></iframe>
+  <iframe id="mf" src="main.html"    title="Main"    name="mainFrame"></iframe>
+</body>
+</html>

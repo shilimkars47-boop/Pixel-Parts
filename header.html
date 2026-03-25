@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Syne:wght@500&display=swap');
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #06091a;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      overflow: hidden;
+    }
+
+    .logo-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+    .logo-link img {
+      height: 150px;
+      width: auto;
+      filter: drop-shadow(0 0 8px rgba(0,229,255,0.5));
+    }
+    .logo-text {
+      font-family: 'Orbitron', monospace;
+      font-size: 10px;
+      color: rgba(0,229,255,0.55);
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      line-height: 1.4;
+    }
+
+    .right-cluster {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .status {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-family: 'Orbitron', monospace;
+      font-size: 9px;
+      color: rgba(107,122,154,0.6);
+      letter-spacing: 2px;
+    }
+    .dot {
+      width: 7px; height: 7px;
+      background: #00ff88;
+      border-radius: 50%;
+      box-shadow: 0 0 8px #00ff88;
+      animation: blink 2.4s ease-in-out infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    .version {
+      font-family: 'Orbitron', monospace;
+      font-size: 9px;
+      color: rgba(0,229,255,0.3);
+      letter-spacing: 2px;
+      border: 1px solid rgba(0,229,255,0.12);
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <a class="logo-link" href="main.html" target="mainFrame">
+    <img src="PixelPartlogo.jpg.png" alt="Pixel Parts Logo" width="auto" height="100">
+    <span class="logo-text">Build Smarter</span>
+  </a>
+  <div class="right-cluster">
+    <span class="version">v1.0</span>
+    <div class="status">
+      <span class="dot"></span>
+      <span>ONLINE</span>
+    </div>
+  </div>
+</body>
+</html>
